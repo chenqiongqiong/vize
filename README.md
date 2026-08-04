@@ -28,6 +28,11 @@
 > This project is under active development and is not yet ready for production use.
 > APIs and features may change without notice.
 
+
+采用**模块化单体(Modular Monolith)**架构
+
+**正常加粗**
+
 ---
 
 ## Features
